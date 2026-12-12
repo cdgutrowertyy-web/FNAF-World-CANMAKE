@@ -47,6 +47,7 @@ Vector2 EntitySize[NUMBER_OF_ENTITY_IDS] =
     [BONNIE]=MEDIUM_SIZE,
     [CHICA]=MEDIUM_SIZE,
     [FOXY]=MEDIUM_SIZE  
+[PROTOTYPE]=MEDIUM_SIZE
 };
 
 // A lookup table for the attacks of each ENTITY_ID in Battle Space
@@ -59,6 +60,7 @@ enum ALL_ATTACKS EntityAttacks[NUMBER_OF_ENTITY_IDS][MAX_ATTACKS] =
     [BONNIE]={},
     [CHICA]={},
     [FOXY]={}  
+
 };
 
 uint16_t EntityBaseHealth[NUMBER_OF_ENTITY_IDS] =
@@ -207,6 +209,7 @@ char * GetEntityName(enum ENTITY_IDs ID)
         [CHICA]="Chica",
         [FOXY]="Foxy",
         [FREDBEAR]="Fredbear"
+    [PROTOTYPE]="Prototype"
     };
     return index[ID][0] ? &index[ID][0] : &index[UNKNOWN][0];
 }
